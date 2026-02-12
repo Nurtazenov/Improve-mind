@@ -12,13 +12,8 @@ model User {
   email String @unique
   name String?
   password String
-  role Role @default(USER)
+  isAdmin Boolean @default(false)
   money Int @default(0)
   createdAt DateTime @default(now()) @map("created_at")
   @@map("users")
-}
-
-enum Role {
-  USER
-  ADMIN
 }
