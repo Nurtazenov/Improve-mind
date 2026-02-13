@@ -16,7 +16,7 @@ export class JwtStrategy extends PassportStrategy(Strategy) {
       secretOrKey: configService.get("JWT_SECRET"),
     });
   }
-  async validate({ _id }) {
+  async validate({ _id }: Pick<PrismaService, "_id">) {
     const user = await this.prisma.user.findById(_id);
     return user;
   }

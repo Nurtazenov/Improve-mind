@@ -1,4 +1,3 @@
-/* eslint-disable @typescript-eslint/no-unsafe-return */
 import { UseGuards } from "@nestjs/common/decorators/core/use-guards.decorator";
 import { OnlyAdminGuard } from "./guards/admin.guard";
 import { JwtAuthGuard } from "./guards/jwt.guard";
