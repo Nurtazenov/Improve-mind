@@ -6,7 +6,7 @@ export class PrismaService
   extends PrismaClient
   implements OnModuleInit, OnModuleDestroy
 {
-  isAdmin: any;
+  isAdmin?: boolean;
   async onModuleInit() {
     await this.$connect();
   }

@@ -2068,6 +2068,7 @@ declare type PrismaOperationSpec<TArgs, TAction = string> = {
 };
 
 export declare interface PrismaPromise<T> extends Promise<T> {
+    [x: string]: any;
     [Symbol.toStringTag]: 'PrismaPromise';
 }
 

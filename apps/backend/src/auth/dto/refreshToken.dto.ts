@@ -1,8 +1,8 @@
-import { IsString } from 'class-validator';
+import { IsString } from "class-validator";
 
 export class RefreshTokenDto {
   @IsString({
-    message: 'You did not pass refresh token or it is not a string!',
+    message: "Вы не передали токен обновления или это не строка!",
   })
   refreshToken!: string;
 }
